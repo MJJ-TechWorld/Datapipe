@@ -1,4 +1,4 @@
-# 📦 Daily Sales Data Pipeline
+# 📦 DataPipe : Daily Sales Data Pipeline
 
 **Four stores. Four formats. One clean Excel file.**
 
