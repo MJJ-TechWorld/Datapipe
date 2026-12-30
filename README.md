@@ -131,16 +131,19 @@ After run 4, the Summary total revenue is **2165**. Rename `nagpur_old.csv` back
 ## 🖼️ Screenshots
 
 - 🛒 **Sales**: all clean orders after run 4
-  <img width="1366" height="768" alt="sales" src="https://github.com/user-attachments/assets/ee91c634-ea58-4c56-b624-73c28d754231" />
+   <img width="1365" height="697" alt="sales" src="https://github.com/user-attachments/assets/a3ee0e1b-2b96-4da7-9aef-cb9363895931" />
+
 
 - ❌ **Rejected**: all 8 bad rows with their reasons
-<img width="1366" height="768" alt="rejected" src="https://github.com/user-attachments/assets/2130d65f-70a9-44a8-ab7a-47ba2fab2a6c" />
+   <img width="1366" height="698" alt="rejected" src="https://github.com/user-attachments/assets/fb127bb5-468b-4d0b-9fae-65b6089489a3" />
+
 
 - 💰 **Summary**: total revenue and both breakdown tables
-<img width="1366" height="768" alt="summary" src="https://github.com/user-attachments/assets/c6257ddb-2332-4f36-b7d6-fbeabb384703" />
+   <img width="1366" height="699" alt="summary" src="https://github.com/user-attachments/assets/27d1027f-9baf-4a0c-83a9-87c8075e698b" />
+
 
 - 🕒 **Run_History**: one line for each run
-<img width="1366" height="768" alt="run_history" src="https://github.com/user-attachments/assets/7bbd5802-019f-4e09-8fa3-12e7de2e7eec" />
+   <img width="1366" height="694" alt="run_history" src="https://github.com/user-attachments/assets/a2bec9d6-854a-4a3a-9903-0a3ba9eb2b1d" />
 
 
 ---
