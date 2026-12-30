@@ -12,6 +12,7 @@ def read_csv_source(source):
 
 def fetch_api_source(source):
     response=requests.get(source["url"], timeout=API_TIMEOUT_SECONDS)
+    response.raise_for_status()
     rows = response.json()["orders"]
     for row in rows:
         row["store"]=source["store"]
@@ -31,6 +32,10 @@ def extract_all(sources):
             print(f"{source['store']}: {len(rows)} rows read")
         
         except FileNotFoundError:
+            failed_sources.append(source["store"])
+            print(f"{source['store']}: FAILED")
+
+        except (requests.RequestException, ValueError, KeyError):
             failed_sources.append(source["store"])
             print(f"{source['store']}: FAILED")
 
