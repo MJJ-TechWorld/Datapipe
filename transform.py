@@ -31,6 +31,7 @@ def parse_price(text):
         return None
     if value > 0:
         return value
+    
     return None
 
 def clean_row(row):

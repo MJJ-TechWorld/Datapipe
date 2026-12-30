@@ -1,4 +1,5 @@
 OUTPUT_FILE = "datapipe_output.xlsx"
+
 API_TIMEOUT_SECONDS = 5
 
 SOURCES = [
@@ -9,5 +10,7 @@ SOURCES = [
 ]
 
 SALES_COLUMNS = ["order_id", "store", "date", "product", "qty", "price", "amount"]
+
 REJECTED_COLUMNS = ["store","order_id", "date", "product", "qty", "price", "reason"]
+
 HISTORY_COLUMNS = ["run_time", "status", "rows_read", "loaded", "rejected", "skipped","failed_sources"]

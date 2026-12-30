@@ -4,6 +4,8 @@ from transform import transform
 from load import load, save_workbook
 from report import get_status, write_summary, add_run_history,print_run_report
 
+#================================================
+
 print("Step 1/4: Extracting data")
 raw_rows, failed_sources = extract_all(SOURCES)
 
@@ -12,6 +14,8 @@ good_rows, bad_rows = transform(raw_rows)
 
 print("Step 3/4: Loading into Excel")
 workbook, loaded, skipped = load(OUTPUT_FILE, good_rows, bad_rows)
+
+#================================================
 
 stats={
     "status": get_status(failed_sources),
@@ -32,3 +36,5 @@ try:
 
 except PermissionError:
     print(f"Could not save {OUTPUT_FILE}. Close it in Excel and run the program again.")
+
+#================================================

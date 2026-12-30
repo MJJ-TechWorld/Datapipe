@@ -1,8 +1,12 @@
-from openpyxl import Workbook, load_workbook
+from openpyxl import Workbook 
+from openpyxl import load_workbook
 import os
-from sources import SALES_COLUMNS, REJECTED_COLUMNS, HISTORY_COLUMNS
+from sources import *
+
+#================================================
 
 def open_workbook(path):
+
     if os.path.exists(path):
         return load_workbook(path)
 
@@ -26,9 +30,11 @@ def existing_order_ids(sheet):
     for row in sheet.iter_rows(min_row=2, values_only=True):
         if row[0] is not None:
             ids.add(row[0])
+
     return ids
 
 def rejected_key(values):
+
     value_tuple = ()
     for value in values:
         if value is None:
@@ -36,7 +42,9 @@ def rejected_key(values):
         else:
             value = str(value)
         value_tuple = value_tuple + (value,)
+
     return value_tuple
+
 
 def existing_rejected_keys(sheet):
     keys = set()
@@ -64,6 +72,7 @@ def add_sales_rows(sheet, rows):
 
     return loaded, skipped
 
+
 def add_rejected_rows(sheet, rows):
     keys = existing_rejected_keys(sheet)
 
@@ -83,7 +92,9 @@ def load(path, good_rows, bad_rows):
     add_rejected_rows(workbook["Rejected"], bad_rows)
     return workbook, loaded, skipped
 
+
 def save_workbook(workbook, path):
+
     temp_path = path + ".tmp"
     workbook.save(temp_path)
     os.replace(temp_path,path)
